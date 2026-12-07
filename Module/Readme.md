@@ -1,8 +1,11 @@
 # Variant 1:
 
 https://leetcode.com/problems/reverse-integer/description/
+#
 https://leetcode.com/problems/divide-two-integers/
+#
 https://leetcode.com/problems/combination-sum/
+#
 https://leetcode.com/problems/path-sum/
 
 
