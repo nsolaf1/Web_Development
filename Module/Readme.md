@@ -1,20 +1,12 @@
 # Variant 1:
 
-https://leetcode.com/problems/palindrome-number/
+https://leetcode.com/problems/reverse-integer/description/
+https://leetcode.com/problems/divide-two-integers/
+https://leetcode.com/problems/combination-sum/
+https://leetcode.com/problems/path-sum/
 
-https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/
 
-# Variant 2:
 
-https://leetcode.com/problems/two-sum/
-
-https://leetcode.com/problems/remove-element/description/
-
-# Variant 3:
-
-https://leetcode.com/problems/remove-element/
-
-https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/
 
 <!-- ```
 var twoSum = function(nums, target) {
