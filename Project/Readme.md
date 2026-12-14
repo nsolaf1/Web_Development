@@ -410,3 +410,8 @@ export const editTodo = async (id: number, text: string) => {
 3. **Требования к сдаче работы:**
    * Отправьте ссылку на ваш GitHub-репозиторий (убедитесь, что файл `.env` добавлен в `.gitignore` и не загружен в репозиторий).
    * Приложите скриншот заполненной таблицы `todo` из консоли Neon (Neon Console).
+
+
+
+###
+https://orm.drizzle.team/docs/tutorials/drizzle-nextjs-neon
